@@ -1,0 +1,16 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Wi-Fi Access</title>
+  <style>body{font-family:Arial;text-align:center;margin-top:100px}input{padding:10px;font-size:18px}button{padding:10px 20px;font-size:18px}</style>
+</head>
+<body>
+  <h2>Enter Wi-Fi Access Code</h2>
+  <form method="post" action="/authorize">
+    <input name="code" type="text" placeholder="123456" maxlength="6" required/><br><br>
+    <input name="mac" type="hidden" value="{{mac}}"/>
+    <button type="submit">Connect</button>
+  </form>
+</body>
+</html>
